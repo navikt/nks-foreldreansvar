@@ -18,7 +18,7 @@ spec:
     enabled: true
     path: /internal/metrics
   replicas:
-    max: 4
+    max: 6
     min: 1
   resources:
     # The Kafka client and Avro need more memory than the HTTP API alone.
